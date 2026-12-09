@@ -1,0 +1,8 @@
+# LF in the repository and in every checkout, whatever core.autocrlf says.
+# Git detects binary files itself and leaves them alone.
+* text=auto eol=lf
+
+# Files that need CRLF: uncomment or add lines for types in this repo.
+# *.ags  text eol=crlf
+# *.bat  text eol=crlf
+# *.cmd  text eol=crlf
